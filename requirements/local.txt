@@ -1,0 +1,30 @@
+-r base.txt
+
+# Django
+factory-boy==3.3.0
+django-debug-toolbar==4.2.0
+django-extensions==3.2.3
+django-coverage-plugin==3.1.0
+pytest-django==4.7.0
+
+Werkzeug[watchdog]==3.0.1
+watchfiles==0.21.0
+
+# Testing
+mypy==1.7.1
+django-stubs[compatible-mypy]==4.2.7
+pytest==7.4.4 
+pytest-sugar==0.9.7
+djangorestframework-stubs[compatible-mypy]==3.14.5
+mixer==7.2.2
+pytest-mock==3.12.0
+
+# Code quality
+flake8==7.0.0
+flake8-isort==6.1.1
+coverage==7.4.0
+black==23.12.1
+djlint==1.34.1
+pylint-django==2.5.5
+pylint-celery==0.3
+pre-commit==3.6.0
